@@ -15,7 +15,16 @@ AutoError is a modular Java error-handling utility framework that simplifies err
 
 📊 A demo project to illustrate usage patterns and best practices
 
-📁 Repository Structure autoerror/ ├── autoerror-annotations # Error annotations for developers ├── autoerror-processor # Annotation processor ├── autoerror-runtime # Runtime support library ├── autoerror-spring-boot-starter # Spring Boot integration ├── autoerror-demo # Example/demo project ├── .gitignore ├── LICENSE └── pom.xml # Parent build file
+📁 Repository Structure <br>
+autoerror/<br>
+ ├── autoerror-annotations # Error annotations for developers<br>
+ ├── autoerror-processor # Annotation processor<br>
+ ├── autoerror-runtime # Runtime support library<br>
+ ├── autoerror-spring-boot-starter # Spring Boot integration<br>
+ ├── autoerror-demo # Example/demo project<br>
+ ├── .gitignore<br>
+ ├── LICENSE<br>
+ └── pom.xml # Parent build file<br>
 
 Each subproject has its own Maven coordinates and can be published or referenced separately.
 
