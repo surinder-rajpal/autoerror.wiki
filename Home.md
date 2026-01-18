@@ -86,9 +86,11 @@ Custom handlers
 Spring Boot usage
 
 Clone the demo, build it, and run to see it in action:
-
-git clone https://github.com/surinder-rajpal/autoerror.git cd autoerror/autoerror-demo mvn clean install mvn spring-boot:run
-
+```
+git clone https://github.com/surinder-rajpal/autoerror.git 
+cd autoerror/autoerror-demo 
+mvn clean install mvn spring-boot:run
+```
 🤝 Contributing
 
 Contributions are welcome! Feel free to:
